@@ -63,4 +63,12 @@ let html = fs
   .replace(/<\/body>/, `<script src="sw-register.js"></script>\n</body>`);
 
 fs.writeFileSync(path.join(outDir, "index.html"), html, "utf8");
-console.log(`Built PWA ${verTag} in ${outDir}`);
+
+// 同步複製到 docs/ 供 GitHub Pages 自動發佈
+const docsDir = path.join(root, "docs");
+fs.mkdirSync(docsDir, { recursive: true });
+for (const file of fs.readdirSync(outDir)) {
+  fs.copyFileSync(path.join(outDir, file), path.join(docsDir, file));
+}
+
+console.log(`Built PWA ${verTag} in ${outDir} (and synced to ${docsDir})`);
