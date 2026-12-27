@@ -1,0 +1,17 @@
+{
+  "name": "wenjian-qu-shibiehua",
+  "version": "1.2.0",
+  "appVersion": "1.2",
+  "description": "本機文件去識別化工具（Windows 免安裝 + iPhone/iPad Safari PWA 離線共用版）",
+  "author": "Muse",
+  "license": "MIT",
+  "main": "desktop/main.js",
+  "scripts": {
+    "build:html": "node scripts/build-single-html.js",
+    "build:html:same": "node scripts/build-single-html.js --no-bump",
+    "build:pwa": "node scripts/build-pwa.js",
+    "build:pwa:same": "node scripts/build-pwa.js --no-bump",
+    "build:all": "node scripts/build-pwa.js && node scripts/build-single-html.js --no-bump",
+    "start": "electron ."
+  }
+}

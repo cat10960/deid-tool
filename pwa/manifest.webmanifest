@@ -1,0 +1,24 @@
+{
+  "name": "文件去識別化工具",
+  "short_name": "去識別化",
+  "description": "本機文件去識別化工具（完全離線、支援 Word / Excel / PDF / 圖片）",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffdf4",
+  "theme_color": "#1f7ae0",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
