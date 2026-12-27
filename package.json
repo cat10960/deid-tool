@@ -1,7 +1,7 @@
 {
   "name": "wenjian-qu-shibiehua",
-  "version": "1.4.0",
-  "appVersion": "1.4",
+  "version": "1.5.0",
+  "appVersion": "1.5",
   "description": "本機文件去識別化工具（Windows 免安裝 + iPhone/iPad Safari PWA 離線共用版）",
   "author": "Muse",
   "license": "MIT",

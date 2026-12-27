@@ -1,5 +1,5 @@
 "use strict";
-const CACHE_NAME = "deid-offline-v1.4";
+const CACHE_NAME = "deid-offline-v1.5";
 const PRECACHE_URLS = [
   "./",
   "./index.html",

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self' blob: 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; worker-src 'self' blob:; connect-src 'self' blob: data:; object-src 'none'; base-uri 'none'">
-<title>文件去識別化工具 v1.4</title>
+<title>文件去識別化工具 v1.5</title>
 <style>
 :root{
   --ink:#17365d; --blue:#1f7ae0; --green:#37b24d; --green-d:#2b8a3e;
@@ -577,7 +577,12 @@ table.xl th{background:#f2f0e2}
   .left-goto .btn{height:22px;padding:0 9px;font-size:12.5px}
   .list{padding:6px}
   .preview{padding:6px}
-  .dropzone,.preview-empty{min-height:140px;padding:12px 10px;gap:8px}
+  .pv-inner.pv-empty{height:100%}
+  .preview-empty{height:100%;min-height:0;padding:16px;font-size:16px}
+  .dropzone{height:100%;min-height:140px;padding:12px 10px;gap:8px}
+  .doc{padding:12px 14px;margin-bottom:10px;font-size:15.5px;line-height:1.65}
+  .page-wrap{margin-bottom:10px}
+  .sheet-wrap{margin-bottom:10px}
   .dropzone .big{font-size:18px;line-height:1.4}
   .dropzone .sub{font-size:13px;line-height:1.4}
   .dropzone .btn{font-size:15.5px;padding:7px 16px}
@@ -622,7 +627,7 @@ table.xl th{background:#f2f0e2}
   <section class="panel" aria-label="資料清單">
     <div class="left-head">
       <div class="title-row">
-        <h1 class="title">文件去識別化 <span class="ver">v1.4</span></h1>
+        <h1 class="title">文件去識別化 <span class="ver">v1.5</span></h1>
         <div class="file-name-row" title="目前開啟的檔案"><span aria-hidden="true">📄</span><span class="file-name" id="fileName">還沒有選檔案</span></div>
       </div>
       <div class="support">支援 Word、Excel、PDF、圖片</div>
